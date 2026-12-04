@@ -1,0 +1,198 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Flavora - My Cart</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="cart.js" defer></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        .cart-page {
+            background: #fff8ee;
+            min-height: 100vh;
+            padding: 40px 6%;
+        }
+
+        .cart-page h1 {
+            color: #402719;
+            margin-bottom: 25px;
+        }
+
+        .cart-layout {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 25px;
+        }
+
+        .cart-products, .price-box {
+            background: white;
+            padding: 22px;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+        }
+
+        .cart-item {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            padding: 18px 0;
+            border-bottom: 1px solid #eee;
+        }
+
+        .cart-item img {
+            width: 115px;
+            height: 105px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .cart-details {
+            flex: 1;
+        }
+
+        .cart-details h3 {
+            margin: 0 0 8px;
+            color: #402719;
+        }
+
+        .cart-price {
+            font-weight: bold;
+            color: #d35400;
+        }
+
+        .quantity-controls {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-top: 12px;
+        }
+
+        .quantity-controls button {
+            background: #fff0df;
+            border: 1px solid #e87542;
+            color: #402719;
+            padding: 5px 12px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .remove-btn {
+            color: #d35400;
+            background: none;
+            border: none;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        .price-box h2 {
+            color: #402719;
+            margin-top: 0;
+        }
+
+        .price-row {
+            display: flex;
+            justify-content: space-between;
+            margin: 18px 0;
+        }
+
+        .grand-total {
+            font-size: 20px;
+            font-weight: bold;
+            border-top: 1px solid #ddd;
+            padding-top: 18px;
+        }
+
+        .checkout-btn {
+            width: 100%;
+            padding: 14px;
+            background: #e87542;
+            color: white;
+            border: none;
+            border-radius: 7px;
+            font-size: 16px;
+            cursor: pointer;
+            margin-top: 15px;
+        }
+
+        .continue-btn {
+            display: inline-block;
+            margin-top: 20px;
+            color: #d35400;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .empty-cart {
+            text-align: center;
+            padding: 40px 10px;
+        }
+
+        @media(max-width: 750px) {
+            .cart-layout {
+                grid-template-columns: 1fr;
+            }
+
+            .cart-item {
+                align-items: flex-start;
+            }
+
+            .cart-item img {
+                width: 90px;
+                height: 90px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <h2>Flavora</h2>
+    <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+    </div>
+</nav>
+
+<section class="cart-page">
+
+    <h1>My Cart </h1>
+
+    <div class="cart-layout">
+
+        <div class="cart-products">
+            <h2>Selected Items</h2>
+            <div id="cart-items"></div>
+            <a href="menu.html" class="continue-btn">← Continue Shopping</a>
+        </div>
+
+        <div class="price-box">
+            <h2>Price Details</h2>
+
+            <div class="price-row">
+                <span>Subtotal</span>
+                <span>$<span id="subtotal">0</span></span>
+            </div>
+
+            <div class="price-row">
+                <span>Delivery Charges</span>
+                <span>$<span id="delivery">0</span></span>
+            </div>
+
+            <div class="price-row grand-total">
+                <span>Total Amount</span>
+                <span>$<span id="total">0</span></span>
+            </div>
+
+            <button class="checkout-btn" onclick="checkout()">
+                Proceed to Checkout
+            </button>
+        </div>
+
+    </div>
+
+</section>
+
+</body>
+</html>

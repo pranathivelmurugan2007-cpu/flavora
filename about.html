@@ -1,0 +1,381 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>About Us - Flavora</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: #fff8ee;
+            color: #402719;
+        }
+
+        /* HERO SECTION */
+        .about-hero {
+            min-height: 330px;
+            background:
+                linear-gradient(rgba(30,15,5,0.55), rgba(30,15,5,0.55)),
+                url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1600");
+
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 40px 20px;
+        }
+
+        .about-hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 55px;
+            color: #ffad42;
+            margin-bottom: 10px;
+        }
+
+        .about-hero p {
+            font-size: 18px;
+        }
+
+        /* ABOUT SECTION */
+        .about-section {
+            padding: 60px 8%;
+            text-align: center;
+        }
+
+        .about-section h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 36px;
+            color: #b64c0a;
+            margin-bottom: 20px;
+        }
+
+        .about-section p {
+            max-width: 900px;
+            margin: auto;
+            line-height: 1.9;
+            color: #665448;
+            font-size: 15px;
+        }
+
+        /* WHY CHOOSE US */
+        .why-section {
+            padding: 20px 8% 65px;
+            text-align: center;
+        }
+
+        .why-section h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 34px;
+            color: #b64c0a;
+            margin-bottom: 30px;
+        }
+
+        .why-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .why-card {
+            background: white;
+            padding: 30px 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+        }
+
+        .why-card .icon {
+            font-size: 42px;
+            margin-bottom: 12px;
+        }
+
+        .why-card h3 {
+            color: #b64c0a;
+            margin-bottom: 10px;
+        }
+
+        .why-card p {
+            font-size: 14px;
+            line-height: 1.8;
+            color: #665448;
+        }
+
+        /* BULK ORDER SECTION */
+        .bulk-section {
+            background: #402719;
+            color: white;
+            padding: 65px 8%;
+            text-align: center;
+        }
+
+        .bulk-section h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 36px;
+            color: #ffad42;
+            margin-bottom: 18px;
+        }
+
+        .bulk-section p {
+            max-width: 850px;
+            margin: 0 auto 25px;
+            line-height: 1.9;
+            font-size: 15px;
+            color: #f2e4d8;
+        }
+
+        .bulk-btn {
+            display: inline-block;
+            background: #e87542;
+            color: white;
+            text-decoration: none;
+            padding: 13px 30px;
+            border-radius: 30px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .bulk-btn:hover {
+            background: #c65320;
+            transform: translateY(-3px);
+        }
+
+        /* FOOTER */
+        .about-footer {
+            background: #24140d;
+            color: white;
+            padding: 45px 8% 18px;
+        }
+
+        .about-footer .footer-container {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+        }
+
+        .about-footer .footer-box h2,
+        .about-footer .footer-box h3 {
+            color: #ffad42;
+            margin-bottom: 15px;
+        }
+
+        .about-footer .footer-box p,
+        .about-footer .footer-box a {
+            color: #e4d6c9;
+            font-size: 14px;
+            line-height: 2;
+        }
+
+        .about-footer .footer-box a {
+            display: block;
+            text-decoration: none;
+        }
+
+        .about-footer .footer-box a:hover {
+            color: #ffad42;
+        }
+
+        .about-footer .footer-bottom {
+            border-top: 1px solid #614333;
+            margin-top: 30px;
+            padding-top: 18px;
+            text-align: center;
+            color: #c9b9ac;
+            font-size: 13px;
+        }
+
+        /* RESPONSIVE */
+        @media(max-width: 768px) {
+            .about-hero h1 {
+                font-size: 38px;
+            }
+
+            .why-container {
+                grid-template-columns: 1fr;
+            }
+
+            .about-footer .footer-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media(max-width: 480px) {
+            .about-footer .footer-container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+
+        <h2 class="logo">Flavora</h2>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="specialities.html">Specialities</a>
+            <a href="offer.html">Offers</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <a href="cart.html" class="cart-link">
+            Cart <span id="cart-count"></span>
+        </a>
+
+    </nav>
+
+    <!-- HERO -->
+    <section class="about-hero">
+        <h1>About Flavora</h1>
+        <p>Good Food, Great Taste, Beautiful Memories!</p>
+    </section>
+
+    <!-- ABOUT US -->
+    <section class="about-section">
+
+        <h2>Welcome to Flavora</h2>
+
+        <p>
+            Flavora is a place where delicious food meets
+            authentic Indian flavours. We believe that good
+            food brings people together and makes every
+            occasion special. Our menu offers a variety of
+            traditional Indian dishes prepared with fresh
+            ingredients, rich spices and great care.
+            Whether you are enjoying a family meal, ordering
+            online or celebrating a special occasion, we aim
+            to make every experience memorable.
+        </p>
+
+    </section>
+
+    <!-- WHY CHOOSE US -->
+    <section class="why-section">
+
+        <h2>Why Choose Flavora?</h2>
+
+        <div class="why-container">
+
+            <div class="why-card">
+                <div class="icon"></div>
+                <h3>Authentic Flavours</h3>
+                <p>
+                    Enjoy delicious Indian dishes with
+                    traditional flavours and rich spices.
+                </p>
+            </div>
+
+            <div class="why-card">
+                <div class="icon"></div>
+                <h3>Fresh Ingredients</h3>
+                <p>
+                    We focus on quality ingredients and
+                    careful food preparation.
+                </p>
+            </div>
+
+            <div class="why-card">
+                <div class="icon"></div>
+                <h3>Customer Satisfaction</h3>
+                <p>
+                    We aim to provide tasty food and
+                    a pleasant experience with every order.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- BULK ORDERS -->
+    <section class="bulk-section">
+
+        <h2>Planning a Big Celebration?</h2>
+
+        <p>
+            Flavora welcomes bulk food orders for weddings,
+            birthday parties, family functions, office meetings,
+            corporate events and other special occasions.
+            Choose your favourite dishes from our menu and
+            let us help make your celebration delicious.
+            For large orders, advance booking is recommended.
+            Contact us to discuss the menu, quantity and
+            order requirements.
+        </p>
+
+        <a href="contact.html" class="bulk-btn">
+            Enquire for Bulk Orders →
+        </a>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="about-footer">
+
+        <div class="footer-container">
+
+            <div class="footer-box">
+                <h2>Flavora</h2>
+                <p>
+                    Bringing authentic Indian flavours
+                    to your table. Fresh food, great taste
+                    and unforgettable experiences.
+                </p>
+            </div>
+
+            <div class="footer-box">
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="menu.html">Menu</a>
+                <a href="specialities.html">Specialities</a>
+                <a href="offers.html">Offers</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <div class="footer-box">
+                <h3>Our Services</h3>
+                <p>Online Ordering</p>
+                <p>Fresh Food</p>
+                <p>Family Dining</p>
+                <p>Party Orders</p>
+                <p>Bulk Food Orders</p>
+            </div>
+
+            <div class="footer-box">
+                <h3>Follow Us</h3>
+                <a href="https://www.instagram.com/">Instagram</a>
+                <a href="https://www.facebook.com/">Facebook</a>
+                <a href="https://www.youtube.com/">YouTube</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 Flavora. All Rights Reserved.</p>
+            <p>Made with love for food lovers.</p>
+        </div>
+
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,629 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us - Flavora</title>
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <!-- FONT AWESOME ICONS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #fffaf0;
+            color: #49352c;
+        }
+
+        /* NAVIGATION BAR */
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 18px 7%;
+            background: #30201c;
+        }
+
+        .logo {
+            color: #f5b942;
+            font-family: 'Playfair Display', serif;
+            font-size: 30px;
+        }
+
+        .logo span {
+            display: block;
+            font-size: 11px;
+            color: white;
+            text-align: center;
+            letter-spacing: 2px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .nav-links a:hover {
+            color: #f5b942;
+        }
+
+        .order-btn {
+            background: transparent;
+            color: #f5b942;
+            border: 1px solid #f5b942;
+            padding: 10px 20px;
+            border-radius: 25px;
+            text-decoration: none;
+        }
+
+        /* CONTACT HERO */
+
+        .contact-heading {
+            background:
+                linear-gradient(
+                    rgba(25, 17, 13, 0.65),
+                    rgba(25, 17, 13, 0.65)
+                ),
+                url("https://thumbs.dreamstime.com/b/assorted-indian-spices-row-black-background-high-resolution-flat-lay-various-designed-as-concept-banner-food-399327406.jpg");
+
+            background-size: cover;
+            background-position: center;
+            text-align: center;
+            padding: 65px 20px;
+            color: white;
+        }
+
+        .contact-heading h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 52px;
+            color: #f5b942;
+            margin: 10px 0;
+        }
+
+        .contact-heading p {
+            font-size: 17px;
+        }
+
+        .heading-line {
+            color: #f5b942;
+            font-size: 25px;
+        }
+
+        /* CONTACT CONTENT */
+
+        .contact-page {
+            padding: 55px 8%;
+            background: #fffaf0;
+        }
+
+        .contact-container {
+            display: grid;
+            grid-template-columns: 1fr 1.4fr;
+            gap: 55px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .contact-info {
+            border-right: 1px solid #d9b76c;
+            padding-right: 35px;
+        }
+
+        .contact-info h2,
+        .contact-form h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 30px;
+            margin-bottom: 15px;
+            color: #49352c;
+        }
+
+        .intro {
+            color: #796b60;
+            font-size: 14px;
+            margin-bottom: 25px;
+        }
+
+        .info-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin: 20px 0;
+        }
+
+        .info-icon {
+            width: 43px;
+            height: 43px;
+            min-width: 43px;
+            border-radius: 50%;
+            background: #75504a;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 19px;
+        }
+
+        .info-icon i {
+            color: white;
+            font-size: 19px;
+        }
+
+        .info-item h3 {
+            font-size: 15px;
+        }
+
+        .info-item p {
+            font-size: 13px;
+            color: #76675e;
+        }
+
+        /* FOLLOW US */
+
+        .follow-us {
+            margin-top: 25px;
+        }
+
+        .follow-us h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 23px;
+            margin-bottom: 12px;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 12px;
+            margin-top: 12px;
+        }
+
+        .social-links a {
+            display: inline-flex;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: #75504a;
+            color: white;
+            text-decoration: none;
+            align-items: center;
+            justify-content: center;
+            font-size: 19px;
+            transition: 0.3s;
+        }
+
+        .social-links a:hover {
+            background: #bd8b36;
+            transform: translateY(-3px);
+        }
+
+        /* MESSAGE FORM */
+
+        .contact-form {
+            background: #fffdf8;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+        }
+
+        .contact-form form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 15px;
+            border: 1px solid #e2d7c9;
+            border-radius: 8px;
+            font-family: 'Poppins', sans-serif;
+            font-size: 13px;
+            background: #fff;
+            outline: none;
+        }
+
+        .contact-form input:focus,
+        .contact-form textarea:focus {
+            border-color: #bd8b36;
+        }
+
+        .contact-form textarea {
+            resize: vertical;
+        }
+
+        .contact-form button {
+            background: #824b4b;
+            color: white;
+            border: none;
+            padding: 15px;
+            border-radius: 30px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .contact-form button:hover {
+            background: #51302f;
+        }
+
+        /* FOOTER */
+
+        .main-footer {
+            background: #30201c;
+            color: white;
+            padding: 35px 8% 15px;
+        }
+
+        .footer-container {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+        }
+
+        .footer-box h2 {
+            color: #f5b942;
+            font-family: 'Playfair Display', serif;
+            font-size: 29px;
+            margin-bottom: 10px;
+        }
+
+        .footer-box h3 {
+            color: #f5b942;
+            margin-bottom: 15px;
+        }
+
+        .footer-box p {
+            color: #ddd0c5;
+            font-size: 13px;
+            line-height: 1.8;
+        }
+
+        .footer-box a {
+            display: block;
+            color: #ddd0c5;
+            text-decoration: none;
+            font-size: 13px;
+            margin: 9px 0;
+        }
+
+        .footer-box a:hover {
+            color: #f5b942;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid #66504a;
+            margin-top: 30px;
+            padding-top: 15px;
+            display: flex;
+            justify-content: space-between;
+            font-size: 12px;
+            color: #ddd0c5;
+        }
+
+        /* MOBILE VIEW */
+
+        @media (max-width: 768px) {
+
+            .navbar {
+                flex-direction: column;
+                gap: 18px;
+            }
+
+            .nav-links {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 15px;
+            }
+
+            .contact-heading h1 {
+                font-size: 35px;
+            }
+
+            .contact-container {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+
+            .contact-info {
+                border-right: none;
+                border-bottom: 1px solid #d9b76c;
+                padding: 0 0 25px;
+            }
+
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-container {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+                gap: 10px;
+            }
+        }
+
+        @media (max-width: 450px) {
+
+            .footer-container {
+                grid-template-columns: 1fr;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+            Flavora
+        </div>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <a href="menu.html" class="order-btn">Order Online</a>
+
+    </nav>
+
+
+    <!-- CONTACT BANNER -->
+
+    <section class="contact-heading">
+
+        <div class="heading-line">────</div>
+
+        <h1>Contact Us</h1>
+
+        <p>We'd love to hear from you!</p>
+
+    </section>
+
+
+    <!-- CONTACT DETAILS AND FORM -->
+
+    <section class="contact-page">
+
+        <div class="contact-container">
+
+            <!-- LEFT SIDE -->
+
+            <div class="contact-info">
+
+                <h2>Get in Touch</h2>
+
+                <p class="intro">
+                    Have a question? Want to make a reservation?
+                    Or just say hello? We're here for you!
+                </p>
+
+                <!-- PHONE -->
+
+                <div class="info-item">
+
+                    <div class="info-icon">
+                        <i class="fa-solid fa-phone"></i>
+                    </div>
+
+                    <div>
+                        <h3>Call Us</h3>
+                        <p>+91 7305713427</p>
+                    </div>
+
+                </div>
+
+                <!-- EMAIL -->
+
+                <div class="info-item">
+
+                    <div class="info-icon">
+                        <i class="fa-solid fa-envelope"></i>
+                    </div>
+
+                    <div>
+                        <h3>Email Us</h3>
+                        <p>flavora@gmail.com</p>
+                    </div>
+
+                </div>
+
+                <!-- ADDRESS -->
+
+                <div class="info-item">
+
+                    <div class="info-icon">
+                        <i class="fa-solid fa-location-dot"></i>
+                    </div>
+
+                    <div>
+                        <h3>Our Address</h3>
+                        <p>Coimbatore, Tamil Nadu</p>
+                    </div>
+
+                </div>
+
+                <!-- OPENING HOURS -->
+
+                <div class="info-item">
+
+                    <div class="info-icon">
+                        <i class="fa-solid fa-clock"></i>
+                    </div>
+
+                    <div>
+                        <h3>Opening Hours</h3>
+                        <p>10 AM – 10 PM</p>
+                    </div>
+
+                </div>
+
+
+                <!-- FOLLOW US -->
+
+                <div class="follow-us">
+
+                    <h3>Follow Us</h3>
+
+                    <div class="social-links">
+
+                        <a href="https://www.instagram.com/" target="_blank">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+
+                        <a href="https://www.facebook.com/" target="_blank">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+
+                        <a href="https://www.youtube.com/" target="_blank">
+                            <i class="fa-brands fa-youtube"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- RIGHT SIDE -->
+
+            <div class="contact-form">
+
+                <h2>Send Us a Message</h2>
+
+                <form onsubmit="alert('Thank you for contacting Flavora!'); return false;">
+
+                    <div class="form-row">
+
+                        <input type="text"
+                               placeholder="Your Name *"
+                               required>
+
+                        <input type="email"
+                               placeholder="Your Email *"
+                               required>
+
+                    </div>
+
+                    <textarea placeholder="Your Message *"
+                              rows="5"
+                              required></textarea>
+
+                    <button type="submit">Send Message</button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer class="main-footer">
+
+        <div class="footer-container">
+
+            <div class="footer-box">
+
+                <h2>Flavora</h2>
+
+                <p>
+                    Indian Restaurant<br>
+                    Bringing authentic Indian flavours
+                    to your table. Fresh food, great taste
+                    and unforgettable experiences.
+                </p>
+
+            </div>
+
+
+            <div class="footer-box">
+
+                <h3>Quick Links</h3>
+
+                <a href="index.html">Home</a>
+                <a href="menu.html">Menu</a>
+                <a href="specialities.html">Specialities</a>
+                <a href="index.html#offers">Offers</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+
+            </div>
+
+
+            <div class="footer-box">
+
+                <h3>Our Services</h3>
+
+                <p>Online Ordering</p>
+                <p>Fresh Food</p>
+                <p>Family Dining</p>
+                <p>Special Offers</p>
+
+            </div>
+
+
+            <div class="footer-box">
+
+                <h3>Follow Us</h3>
+
+                <a href="https://www.instagram.com/">Instagram</a>
+                <a href="https://www.facebook.com/">Facebook</a>
+                <a href="https://www.youtube.com/">YouTube</a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>© 2026 Flavora. All Rights Reserved.</p>
+
+            <p>Made with love for food lovers.</p>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
